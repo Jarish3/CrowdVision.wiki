@@ -8,6 +8,6 @@ Dopo che l'utente ha scelto la mensa desiderata, l'applicazione mostrerà l'ulti
 
 * [Vision](https://github.com/Jarish3/CrowdVision/wiki/Vision)
  
-* [Components/Architecture](https://github.com/Jarish3/CrowdVision/wiki/Components-Architecture)
+* [Components/Architecture](https://github.com/Jarish3/CrowdVision/wiki/Components-&-Architecture)
   
 * [Organization](https://github.com/Jarish3/CrowdVision/wiki/Organization)
