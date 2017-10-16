@@ -4,7 +4,7 @@ Crowdvision è un'applicazione capace di determinare quante persone sono present
 
 Lo scopo di Crowdvision è di aiutare l'utente ha scegliere il momento e il luogo più adatto per recarsi a pranzo e/o cena, riducendo i tempi di attesa e _migliorando l'esperienza generale della mensa_.
 
-Dopo che l'utente ha scelto la mensa desiderata, l'applicazione mostrerà l'ultima cattura della webcam e _alcuni dati_ (orari, frequenza, disponibilità, ecc).
+Dopo che l'utente ha scelto la mensa desiderata, l'applicazione mostrerà l'ultima cattura della webcam e _alcuni dati_ (orari, frequenza, disponibilità di posti, ecc).
 
 * [Vision](https://github.com/.../wiki/Vision)
  
