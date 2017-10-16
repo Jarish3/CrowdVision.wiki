@@ -6,8 +6,8 @@ Lo scopo di Crowdvision è di aiutare l'utente ha scegliere il momento e il luog
 
 Dopo che l'utente ha scelto la mensa desiderata, l'applicazione mostrerà l'ultima cattura della webcam e _alcuni dati_ (orari, frequenza, disponibilità di posti, ecc).
 
-* [Vision](https://github.com/.../wiki/Vision)
+* [Vision](https://github.com/Jarish3/CrowdVision/wiki/Vision)
  
-* [Components/Architecture](https://github.com/.../wiki/Components-Architecture)
+* [Components/Architecture](https://github.com/Jarish3/CrowdVision/wiki/Components-Architecture)
   
-* [Organization](https://github.com/.../wiki/Organization)
+* [Organization](https://github.com/Jarish3/CrowdVision/wiki/Organization)
