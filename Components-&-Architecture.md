@@ -1,8 +1,7 @@
-### Componenti utilizzati
+## Componenti utilizzati
+### Front-end
 
+### Back-end
 
-## Front-end
-
-## Back-end
-
-## API
+### API
+- Google Vision API
