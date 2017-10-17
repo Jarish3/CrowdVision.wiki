@@ -1,4 +1,7 @@
 ## Purpose
+Lo scopo di Crowdvision è di creare un sistema di applicazioni per la misurazione dell'affluenza di persone in un determinato luogo. Lo scopo della nostra demo 
+aiutare l'utente a scegliere il momento e il luogo più adatto per recarsi a pranzo e/o cena, riducendo i tempi di attesa e migliorando l'esperienza generale della mensa universitaria.
+
 Lo scopo di Crowdvision è di aiutare l'utente a scegliere il momento e il luogo più adatto per recarsi a pranzo e/o cena, riducendo i tempi di attesa e migliorando l'esperienza generale della mensa universitaria.
 
 ## Main Features
