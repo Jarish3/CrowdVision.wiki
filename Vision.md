@@ -23,5 +23,3 @@ Queste sono sviluppate utilizzando il linguaggio HTML per la sezione grafica e J
 - *db manager* che gestisce un piccolo database contenete le informazioni necessarie.
 3. API
 - L'elaborazione dei dati avviene tramite Google Vision il quale, partendo da un'immagine, permette di ottenere una stima del nummero di persone presenti.
-
-## Final demo???
