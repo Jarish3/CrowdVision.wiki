@@ -1,5 +1,5 @@
 ## Struttura di CrowdVision
-_link_
+![pic](https://raw.githubusercontent.com/Jarish3/CrowdVision/master/Prototypes/Structure.png)
 
 Nel nostro caso d'uso gli elementi sono così definiti:  
 - User Interface: Heroku con HTML per interfaccia e Javascript per la comunicazione con DB  
