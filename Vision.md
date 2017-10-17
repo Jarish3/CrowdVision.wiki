@@ -19,7 +19,7 @@ Il sistema preleva l'ultima cattura della webcam e la elabora per fornire all'ut
 Queste sono sviluppate utilizzando il linguaggio HTML per la sezione grafica e JavaScript per l'input dei parametri di ricerca verso il back-end.
 2. Il back-end utilizza:
 - Node.js che si occupa di gestire il server per processare i dati ricevuti e rimandarli al front-end,
-- Heroku  che permette la gestione del suddetto server in cloud,
-- *db manager* che gestisce un piccolo database contenete le informazioni necessarie.
+- Heroku che permette la gestione del suddetto server in cloud,
+- Postgres che gestisce un piccolo database contenete le informazioni necessarie.
 3. API
 - L'elaborazione dei dati avviene tramite Google Vision il quale, partendo da un'immagine, permette di ottenere una stima del nummero di persone presenti.
