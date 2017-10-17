@@ -2,7 +2,7 @@
 _link_
 
 Nel nostro caso d'uso gli elementi sono così definiti:  
-- UI: Heroku con HTML per interfaccia e Javascript per la comunicazione con DB  
+- User Interface: Heroku con HTML per interfaccia e Javascript per la comunicazione con DB  
 - Database: PostgreSQL  
 - Pooler: Core di CrowdVision in C++  
 - Google Vision  
