@@ -1,6 +1,3 @@
-## Mockup
-_link_
-
 ## Purpose
 Lo scopo di Crowdvision è di aiutare l'utente a scegliere il momento e il luogo più adatto per recarsi a pranzo e/o cena, riducendo i tempi di attesa e migliorando l'esperienza generale della mensa universitaria.
 
