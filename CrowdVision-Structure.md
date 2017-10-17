@@ -7,6 +7,3 @@ Nel nostro caso d'uso gli elementi sono così definiti:
 - Pooler: Core di CrowdVision in C++  
 - Google Vision  
 - Telecamere: Webcam dell'Università
-
-## Mockup
-_link_
