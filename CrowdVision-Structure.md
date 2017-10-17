@@ -4,6 +4,6 @@
 Nel nostro caso d'uso gli elementi sono così definiti:  
 - User Interface: Heroku con HTML per interfaccia e Javascript per la comunicazione con DB  
 - Database: PostgreSQL  
-- Pooler: Core di CrowdVision in C++  
+- Pooler: Core di CrowdVision  
 - Google Vision  
 - Telecamere: Webcam dell'Università
