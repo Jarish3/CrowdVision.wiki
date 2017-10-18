@@ -1,15 +1,15 @@
 ## Features
 ### Previsioni
-- Previsione tempi di attesa nelle varie mense
-- Grafici sull'andamento dell'affluenza per ogni mense in intervalli di tempo diveri
+- Previsione dei possibili tempi di attesa nelle mense considerate
+- Grafici sull'andamento dell'affluenza per ogni mensa in intervalli di tempo diversi
 ### Ottenimento dati automatico
 - Collegamento con le webcam delle mense universitarie per elaborazione dati
 
 ## Releases
 ### First release
-- Prime iterazione della UI
+- Prima iterazione della UI
 - Salvataggio di dati essenziali nel database per testare il collegamento tra pooler e database 
-- Test dell'applicazione con immagini campione per gestire il colloquio tra pooler e GoogleVision API
+- Test dell'applicazione con immagini campione per gestire il colloquio tra pooler e le GoogleVision API
 
 ### Second release
 - Implementazione del collegamento con le webcam dell'Università
