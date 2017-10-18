@@ -8,4 +8,14 @@
 - Per la gestione delle tasks utilizziamo l'utility Waffle associata a GitHub.
 
 ## Activity Planning
-Per la consegna dello Step 1 del progetto, il lavoro è stato svolto sempre in gruppo durante le riunioni prestabilite.
+### Step 1
+Per la consegna dello Step 1 del progetto, il gruppo ha svolto il lavoro contemporaneamente durante le riunioni concordate.
+
+### Step 2
+
+## Group Members
+Alberti|Giorgio|giorgio.alberti@studenti.unitn.it
+Barbieri|Giacomo|giacomo.barbieri@studenti.unitn.it
+|Arturo|@studenti.unitn.it
+|Giovanni|@studenti.unitn.it
+|Alessandro|@studenti.unitn.it
