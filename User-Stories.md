@@ -6,6 +6,6 @@ Accedo all'interfaccia principale e seleziono la mensa della quale voglio avere 
 ![pic](https://raw.githubusercontent.com/Jarish3/CrowdVision/master/Prototypes/Mockup1a.png)  
 L'utente sceglie la tipologia di ricerca preferita e dopo aver selezionato la mensa desiderata, clicca su `Vai`.
 
-### 2. Vision page  
+### 2. Camera page  
 ![pic](https://raw.githubusercontent.com/Jarish3/CrowdVision/master/Prototypes/Mockup1b.png)  
 Le informazioni vengono presentate all'utente che può scegliere di condividerle su altre piattoforme tramite l'apposito tasto.
