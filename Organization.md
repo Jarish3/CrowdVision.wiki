@@ -14,8 +14,10 @@ Per la consegna dello Step 1 del progetto, il gruppo ha svolto il lavoro contemp
 ### Step 2
 
 ## Group Members
-Alberti|Giorgio|giorgio.alberti@studenti.unitn.it
-Barbieri|Giacomo|giacomo.barbieri@studenti.unitn.it
-|Arturo|@studenti.unitn.it
-|Giovanni|@studenti.unitn.it
-|Alessandro|@studenti.unitn.it
+Cognome | Nome | Email
+--- | --- | ---
+Alberti | Giorgio | giorgio.alberti@studenti.unitn.it
+Barbieri | Giacomo | giacomo.barbieri@studenti.unitn.it
+Cocchiara | Giovanni | giovanni.cocchiara@studenti.unitn.it
+Gnutti|Alessandro | alessandro.gnutti@studenti.unitn.it 
+Valbusa Bindinelli | Arturo | arturo.bindinelli@studenti.unitn.it
