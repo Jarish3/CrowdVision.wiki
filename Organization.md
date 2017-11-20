@@ -19,5 +19,4 @@ Cognome | Nome | Email
 Alberti | Giorgio | giorgio.alberti@studenti.unitn.it
 Barbieri | Giacomo | giacomo.barbieri@studenti.unitn.it
 Cocchiara | Giovanni | giovanni.cocchiara@studenti.unitn.it
-Gnutti|Alessandro | alessandro.gnutti@studenti.unitn.it 
-Valbusa Bindinelli | Arturo | arturo.bindinelli@studenti.unitn.it
+Gnutti|Alessandro | alessandro.gnutti@studenti.unitn.it
