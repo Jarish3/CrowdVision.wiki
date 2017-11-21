@@ -1,10 +1,9 @@
-## How to Demo
+## User Story
 ### 1. Landing page  
 ![pic](https://raw.githubusercontent.com/Jarish3/CrowdVision/Mockup---AlessandroG/Mockup2_1.png)  
-### 2. Camera page  
+### 2. Info page  
 ![pic](https://raw.githubusercontent.com/Jarish3/CrowdVision/Mockup---AlessandroG/Mockup2_2.png)  
 
-## User Story
 Come...|Voglio...|In modo da...|Utilizzo...
 ---|---|---|---
 studente|poter selezionare una mensa dell'università|da sapere quante persone sono in coda|il menù a tendina presente nella landing page
