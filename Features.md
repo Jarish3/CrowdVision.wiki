@@ -1,8 +1,7 @@
 ## Features
-### Previsioni disponibili
-- Previsione dei possibili tempi di attesa nella mensa scelta
+### Statistiche disponibili
+- Previsione dei possibili tempi di attesa nella mensa scelta 
 - Grafici sull'andamento dell'affluenza per ogni singola mensa in intervalli di tempo diversi
-- Schemi comparativi con dati sull'affluenza passati per consigliare possibili alternative
 ### Acquisizione automatica dei dati
 - Collegamento con le webcam delle mense universitarie per l'ottenimento delle immagini
 
