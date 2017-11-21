@@ -1,9 +1,8 @@
 ## Struttura di CrowdVision
-![pic](https://raw.githubusercontent.com/Jarish3/CrowdVision/master/Prototypes/Structure.png)
+![pic](https://raw.githubusercontent.com/Jarish3/CrowdVision/Mockup---AlessandroG/Diagram2.jpg)
 
-Nella nostra demo gli elementi sono così definiti:  
-- User Interface: Heroku con HTML per l'interfaccia grafica e Javascript per la comunicazione con il database  
-- Database: PostgreSQL  
-- Pooler: Core di CrowdVision in Java
-- Google Vision  
-- Telecamere: Webcam dell'Università di Trento
+_Legenda:_
+- Dati tecnici -> Orario e luogo della cattura della telecamera ottenuti dalla webcam
+- Dati Google Vision -> Tutti i dati ottenuti dall'utilizzo di Google Vision
+- Dati statici -> Informazioni generali riguardanti le mense (orari, indirizzo, ecc) inseriti da noi all'interno del database
+- Dati statistici -> Informazioni riguardanti le statistiche d'utilizzo delle mense
