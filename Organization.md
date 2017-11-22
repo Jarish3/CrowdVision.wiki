@@ -9,5 +9,5 @@ Per la comunicazione e la discussione di idee è stato creato un gruppo su Teleg
 ## Activity Planning
 1. Pooler + API: Cocchiara Giovanni
 2. Database: Alberti Giorgio
-3. Server: Gnutti Alessandro  
-4: User Interface: Barbieri Giacomo
+3. Server: Gnutti Alessandro
+4. User Interface: Barbieri Giacomo
