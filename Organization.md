@@ -4,7 +4,7 @@
 - Un branch `test` contenente di volta in volta il codice da testare prima di essere inserito nel `master`
 comunicazione e la discussione 
 ## Communication  
-Per la di idee è stato creato un gruppo su Telegram mentre per la gestione delle tasks è stata creata una bacheca sul sito Trello.
+Per la di idee è stato creato un gruppo su Telegram mentre per la gestione delle tasks è stata creata una bacheca sul sito [Trello](https://trello.com/b/AAcNOOdr/crowdvision).
 
 ## Activity Planning
 1. Pooler + API: Cocchiara Giovanni
