@@ -1,16 +1,13 @@
 ## Features
-- Previsione dei possibili tempi di attesa nelle mense considerate 
-- Grafici e tabelle sull'affluenza e sui tempi di attesa per ogni singola mensa in intervalli di tempo diversi
-- Collegamento con le webcam delle mense universitarie per l'ottenimento delle immagini
+Un elenco più dettagliato delle features della nostra applicazione sotto forma di user stories puo' essere consultato nella nostra bacheca presente su [Trello](https://trello.com/b/AAcNOOdr/crowdvision).
 
-## Releases
-### First release
-- Prima iterazione della UI
-- Salvataggio di dati campione nel database per testare la connessione tra pooler e database 
-- Test dell'applicazione con immagini inserite manualmente per verificare il collegamento tra pooler e le Google Vision API
+Per semplicità riportiamo qui le features principali:
+- Collegamento con le webcam delle mense universitarie per l'ottenimento automatico delle immagini senza la necessita' di crowdsourcing
+- Possibilità di salvare tra i preferiti del proprio browser la pagina contenente le informazioni di una singola mensa
+- Previsione dei possibili tempi di attesa nelle mense considerate
 
-### Second release
-- Seconda iterazione della UI
-- Implementazione del collegamento con le webcam dell'Università
-- Creazione di modelli per la generazione di statistiche sull'affluenza e i tempi di attesa
-- Trovare un nome e una veste grafica più adatta all'applicazione
+### Possibili sviluppi futuri
+A causa del poco tempo a disposizione e del ridotto numero di membri del nostro gruppo, le seguenti features sono da intendersi come possibili sviluppi futuri dell'applicazione:
+- Geolocalizzazione dell'utente per trovare la mensa più vicina alla sua posizione
+- Condivisione dei risultati della propria ricerca sui principali social network
+- Miglioramento della previsione dei tempi di attesa tramite il crowdsourcing 
