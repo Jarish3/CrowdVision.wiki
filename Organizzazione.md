@@ -20,9 +20,8 @@
 
 
 ## Branching strategy
-- Il branch `master` contiene il codice funzionante e aggiornato proveniente solo dai vari branch
-- Un branch `Feature X---Nome programmatore` dedicato ad ogni feature del progetto che viene gestito dal membro del gruppo che si occupa della sua creazione e della sua correttezza
+- Il branch `master` contiene il codice funzionante e aggiornato proveniente dai vari branch
+- Un branch `feature X---programmatore` dedicato ad ogni feature del progetto che viene gestito dal membro del gruppo che si occupa della sua creazione e della sua correttezza
  
 ## Communicazione  
 Per comunicazione all'interno del gruppo è stato creato un gruppo su Telegram mentre per la gestione delle tasks è stata creata una bacheca sul sito [Trello](https://trello.com/b/AAcNOOdr/crowdvision).
-
