@@ -2,8 +2,9 @@
 Un elenco più dettagliato delle features della nostra applicazione sotto forma di user stories puo' essere consultato nella nostra bacheca presente su [Trello](https://trello.com/b/AAcNOOdr/crowdvision).
 
 Per semplicità riportiamo qui le features principali:
+- Confronto dei tempi di attesa nelle mense universitarie suddivise per zona geografica
 - Collegamento con le webcam delle mense universitarie per l'ottenimento automatico delle immagini senza la necessita' di crowdsourcing
-- Possibilità di salvare tra i preferiti del proprio browser la pagina contenente le informazioni di una singola mensa
+- Salvataggio tra i preferiti del proprio browser la pagina contenente le informazioni di una singola mensa
 - Previsione dei possibili tempi di attesa nelle mense considerate
 
 ### Possibili sviluppi futuri
