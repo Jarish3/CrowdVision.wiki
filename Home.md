@@ -1,8 +1,6 @@
 # CrowdVision
 Lo scopo di Crowdvision è quello di permettere di stabilire quante persone sono presenti in un determinato luogo tramite l'utilizzo delle API di Microsoft Azure Computer Vision. Lo scopo di questo progetto sarà creare una demo funzionante utilizzabile nel contesto delle mense dell'Università di Trento.
 
-E' possibile provare l'applicazione all'indirizzo: [link]
-
 * [CrowdVision Structure](https://github.com/Jarish3/CrowdVision/wiki/CrowdVision-Structure)
 * [Componenti](https://github.com/Jarish3/CrowdVision/wiki/Componenti)
 * [Features](https://github.com/Jarish3/CrowdVision/wiki/Features)
