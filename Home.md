@@ -9,8 +9,9 @@ Lo scopo di Crowdvision è quello di permettere di stabilire quante persone sono
 * [Acceptance Strategy](https://github.com/Jarish3/CrowdVision/wiki/Acceptance-Strategy)
 * [Mockup](https://github.com/Jarish3/CrowdVision/wiki/Mockup)
 * [Organizzazione](https://github.com/Jarish3/CrowdVision/wiki/Organizzazione)
-* [Bacheca Trello](https://trello.com/b/AAcNOOdr/crowdvision)
 
+## Link utili
+* [Bacheca Trello](https://trello.com/b/AAcNOOdr/crowdvision)
 * [Github Repository](https://github.com/Jarish3/CrowdVision)
 * [Link Heroku]()
 
