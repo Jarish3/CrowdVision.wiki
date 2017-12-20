@@ -15,6 +15,7 @@
 **3. Gnutti Alessandro (Alessandro G09)**
 - Realizzazione prima e seconda versione User Interface (HTML, CSS) -> [Branch](https://github.com/Jarish3/CrowdVision/tree/UIv2---AlessandroG)
 - Realizzazione mockup User Interface e struttura CrowdVision -> [Branch](https://github.com/Jarish3/CrowdVision/tree/Mockup---AlessandroG)
+- Popolazione del Database
 
 
 ## Branching strategy
