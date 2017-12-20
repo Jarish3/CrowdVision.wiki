@@ -15,7 +15,7 @@ Lo scopo di Crowdvision è quello di permettere di stabilire quante persone sono
 * [Github Repository](https://github.com/Jarish3/CrowdVision)
 * [Link Heroku]()
 
-## Componenti
+## Componenti del gruppo
 Cognome|Nome|Email
 ---|---|---
 Barbieri|Giacomo|giacomo.barbieri@studenti.unitn.it
