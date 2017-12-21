@@ -13,7 +13,7 @@ Lo scopo di Crowdvision è quello di permettere di stabilire quante persone sono
 ## Link utili
 * [Bacheca Trello](https://trello.com/b/AAcNOOdr/crowdvision)
 * [Github Repository](https://github.com/Jarish3/CrowdVision)
-* [Link Heroku]()
+* [Link Heroku](https://crowdvision-b.herokuapp.com/home.html)
 
 ## Componenti del gruppo
 Cognome|Nome|Email
